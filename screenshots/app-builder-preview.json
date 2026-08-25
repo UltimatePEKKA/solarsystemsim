@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ephemeris",
+      "hasCanvas": false,
+      "bodyTextLen": 202,
+      "bodyTextHash": "2452a5ff594d4882628b6bd0ee8307439dfe47e62f7fc951933d375303febec6",
+      "bodyTextPrefix": "Ephemeris LIVE ORRERY 25 Aug 2026 04:41 UTC Now 8.0 d/s Simulati",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ephemeris",
+      "hasCanvas": true,
+      "bodyTextLen": 224,
+      "bodyTextHash": "a1b17f57a32c6ca0bc5c4e2a24e5e6d75880bbe1a8c48822a58f4d382304553d",
+      "bodyTextPrefix": "JUPITER SATURN URANUS Ephemeris LIVE ORRERY 28 Aug 2026 00:34 UT",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
